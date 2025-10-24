@@ -20,23 +20,23 @@ document.addEventListener('DOMContentLoaded', function () {
             return;
         }
 
-        // Task Creation and Removal
-        const listItem = document.createElement('li');
-        listItem.textContent = taskText;
+                // Task Creation and Removal
+        const li = document.createElement('li');
+        li.textContent = taskText;
 
         // Button for removing the Task
         const removeButton = document.createElement('button');
         removeButton.textContent = "Remove";
-        removeButton.className = 'remove-btn';
+        removeButton.classList.add ('remove-btn');
 
         // Assigning an on-click event to the remove button
         removeButton.onclick = function () {
-            taskList.removeChild(listItem);
+            taskList.removeChild(li);
         };
 
         // appending the button to list the items, then append the items to a list
-        listItem.appendChild(removeButton);
-        taskList.appendChild(listItem);
+        li.appendChild(removeButton);
+        taskList.appendChild(li);
 
         // Clear the task input field
         taskInput.value = "";
